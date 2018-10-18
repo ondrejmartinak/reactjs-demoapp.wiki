@@ -1,3 +1,3 @@
 Welcome to the reactjs-demoapp wiki!
 
-Project pre-requisites initialisation 
+[here](https://github.com/ondrejmartinak/reactjs-demoapp/wiki/prerequisites-node-modules-installation) 
